@@ -29,3 +29,5 @@ Muse, we both receive 1 billion Muse tokens, under the terms shown on
 Muse's invite screen.
 
 Guide and FAQ: https://amine-hz.github.io/muse-invite-code-k64zni/
+
+Previous code IABD26 is exhausted (0 uses). Longer guide: https://amine-hz.github.io/muse-invite-code/
