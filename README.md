@@ -8,7 +8,7 @@ does the person whose code they used.
 
 **K64ZNI**
 
-Remaining uses: **30** (checked 15 December 2026)
+Remaining uses: **29** (checked 16 December 2026)
 
 ## How to redeem
 
