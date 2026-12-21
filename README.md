@@ -1,5 +1,7 @@
 # Muse invite code K64ZNI - 1 billion free tokens
 
+> **Update, 21 December 2026: K64ZNI is fully redeemed (0 of 30 uses left).** Thank you to everyone who used it. This code can no longer be redeemed, so please do not try; any other valid invite code gives the same 1 billion token bonus when redeemed in Settings within 48 hours of joining.
+
 Muse is Meta's personal AI agent. New users who redeem an invite code in
 Settings **within 48 hours of joining** get **1 billion Muse tokens**, and so
 does the person whose code they used.
@@ -8,7 +10,7 @@ does the person whose code they used.
 
 **K64ZNI**
 
-Remaining uses: **2** (checked 21 December 2026)
+Remaining uses: **0 of 30** (checked 21 December 2026)
 
 ## How to redeem
 
